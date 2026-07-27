@@ -137,3 +137,9 @@ By exploring these examples, you will learn how to:
 ## Author
 SHAHID KHAN 
 This repository is intended for students and beginners who want hands-on practice with Machine Learning concepts using Python.
+
+
+<br>
+what had been done :
+added diabetes classification
+added iris classification 7/27/2026
